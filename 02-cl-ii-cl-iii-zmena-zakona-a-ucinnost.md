@@ -12,7 +12,7 @@
 >
 > 2. § 40 sa zrušuje.
 
-Článok II je **novelizačným článkom**, ktorým zákon menil a dopĺňal zákon Slovenskej národnej rady č. 330/1991 Zb. o pozemkových úpravách, usporiadaní pozemkového vlastníctva, pozemkových úradoch, pozemkovom fonde a o pozemkových spoločenstvách. Jeho obsah sa vykonal do textu tohto zákona a samostatný normatívny význam už nemá; zostáva však dôležitý pre výklad niekoľkých ustanovení článku I.
+Článok II je **novelizačným článkom**, ktorým zákon menil a dopĺňal zákon Slovenskej národnej rady č. 330/1991 Zb. o pozemkových úpravách, usporiadaní pozemkového vlastníctva, pozemkových úradoch, pozemkovom fonde a o pozemkových spoločenstvách. Jeho obsah sa vykonal do textu zákona SNR č. 330/1991 Zb. a samostatný normatívny význam už nemá; zostáva však dôležitý pre výklad niekoľkých ustanovení článku I.
 
 **Bod 1** doplnil do § 16 zákona SNR č. 330/1991 Zb. odsek 7, podľa ktorého je na spory o vlastnícke práva k nehnuteľnostiam príslušný súd. Doplnenie jednoznačne oddelilo administratívny postup pozemkových úradov od rozhodovania sporov o vlastníctvo, ktoré patrí súdom. Zodpovedá to koncepcii tohto zákona, ktorý sporné otázky zveruje súdu (§ 10 ods. 2, § 16).
 
