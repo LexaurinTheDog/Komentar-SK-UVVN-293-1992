@@ -40,7 +40,7 @@ Pri každom ustanovení je uvedené jeho doslovné znenie (vrátane poznámok po
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona, jeho poznámok pod čiarou a údajov Slov-Lexu o predpise. **Judikatúra nie je súčasťou tejto verzie komentára.**
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona, jeho poznámok pod čiarou a údajov Slov-Lexu o predpise. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).**
 
 ## Licencia a výhrada
 
