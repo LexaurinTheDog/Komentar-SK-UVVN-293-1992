@@ -206,7 +206,7 @@ Príklad: Ak držiteľ začal pozemok držať v dobrej viere pred jeho začlenen
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Cdo/362/2014](https://obcan.justice.sk/content/public/item/0b5bdf2c-4fd9-444f-bfaa-98ec8fac3f8d) — 26. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-362-2014.md)
+- *NS SR* [6Cdo/362/2014](https://obcan.justice.sk/content/public/item/0b5bdf2c-4fd9-444f-bfaa-98ec8fac3f8d) — 26. 10. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-362-2014.md)
   > „V tejto súvislosti treba poznamenať, že ani prípadné odovzdanie poľnohospodárskych pozemkov do užívania JRD neprerušuje plynutie vydržacej doby (§ 18 ods. 3 zákona č. 293/1992 Zb. o úprave niektorých vlastníckych vzťahov k nehnuteľnostiam - pozri R 44/1996).“
 
 ### § 18a

@@ -14,5 +14,5 @@ Vyťažená bola 1 judikatúrna téza z 1 miestneho rozhodnutia.
 
 ### [§ 18 — Časová pôsobnosť](01-cl-i-ucel-osobitne-pripady-dedicske-podiely.md)
 
-- *NS SR* [6Cdo/362/2014](judikatura/NS-SR-6Cdo-362-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/0b5bdf2c-4fd9-444f-bfaa-98ec8fac3f8d)) — 26. 10. 2016, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/362/2014](judikatura/NS-SR-6Cdo-362-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/0b5bdf2c-4fd9-444f-bfaa-98ec8fac3f8d)) — 26. 10. 2016, uznesenie, citovaná pasáž
   > „V tejto súvislosti treba poznamenať, že ani prípadné odovzdanie poľnohospodárskych pozemkov do užívania JRD neprerušuje plynutie vydržacej doby (§ 18 ods. 3 zákona č. 293/1992 Zb. o úprave niektorých vlastníckych vzťahov k nehnuteľnostiam - pozri R 44/1996).“
