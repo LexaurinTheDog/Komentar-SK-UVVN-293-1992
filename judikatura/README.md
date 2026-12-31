@@ -6,6 +6,6 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 1 rozhodnutie, 
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
-| NS SR | [6Cdo/362/2014](NS-SR-6Cdo-362-2014.md) | 26. 10. 2016 | rozsudok | § 18 | [NS-SR-6Cdo-362-2014.md](NS-SR-6Cdo-362-2014.md) |
+| NS SR | [6Cdo/362/2014](NS-SR-6Cdo-362-2014.md) | 26. 10. 2016 | uznesenie | § 18 | [NS-SR-6Cdo-362-2014.md](NS-SR-6Cdo-362-2014.md) |
 
 **Ustanovenia bez judikatúry z miestnych zdrojov (11):** § 1, § 10, § 12, § 13, § 14, § 15, § 16, § 17, § 18a, § 20, § 21
